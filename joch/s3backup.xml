@@ -53,7 +53,7 @@
   <Data>
   </Data>
   <Banner></Banner>
-  <Icon>http://i.imgur.com/NqyrUIy.png</Icon>
+  <Icon>https://raw.githubusercontent.com/joch/unraid-docker-templates/master/images/s3backup-icon.png</Icon>
   <Beta>False</Beta>
   <Category>Backup: Cloud:</Category>
   <Changes>
